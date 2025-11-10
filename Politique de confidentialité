@@ -1,0 +1,88 @@
+# Privacy Policy for QuizzyLive
+
+**Last Updated: November 10, 2025**
+
+## Introduction
+
+QuizzyLive ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.
+
+## Information We Collect
+
+### Personal Information
+- **Email Address**: Required for account creation and authentication
+- **Username**: Chosen by you to identify your account
+- **Avatar**: Optional selfie or profile picture you choose to upload
+
+### Usage Data
+- **Quiz Data**: Quizzes you create, questions, answers, and settings
+- **Response Data**: Your answers and scores when participating in quizzes
+- **Session Data**: Information about your quiz sessions and participation
+
+## How We Use Your Information
+
+We use your information to:
+- Create and manage your account
+- Enable quiz creation and participation
+- Store your quiz history and scores
+- Provide real-time quiz functionality
+- Improve our services
+
+## Data Storage and Security
+
+- All data is stored securely using Supabase (a secure cloud database platform)
+- Data is encrypted in transit using HTTPS/TLS
+- We implement industry-standard security measures to protect your information
+- Your password is encrypted and never stored in plain text
+
+## Data Sharing
+
+- We do **NOT** sell your personal information to third parties
+- We do **NOT** share your data with advertisers
+- Quiz data may be visible to other participants in live quiz sessions
+- We only share data as required by law
+
+## Your Rights
+
+You have the right to:
+- Access your personal data
+- Update or correct your information
+- Delete your account and associated data
+- Export your quiz data
+
+To exercise these rights, contact us at the email below or use the account settings in the app.
+
+## Data Retention
+
+- We retain your data as long as your account is active
+- When you delete your account, your personal data is permanently removed
+- Quiz data may be retained for legitimate business purposes
+
+## Children's Privacy
+
+QuizzyLive is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe we have collected such information, please contact us immediately.
+
+## Changes to This Policy
+
+We may update this Privacy Policy from time to time. We will notify you of any changes by:
+- Updating the "Last Updated" date
+- Posting the new policy in the app
+- Sending you an email notification for significant changes
+
+## Third-Party Services
+
+We use the following third-party services:
+- **Supabase**: Database and authentication services (see their privacy policy at https://supabase.com/privacy)
+
+## Contact Us
+
+If you have questions about this Privacy Policy, please contact us at:
+
+**Email**: [YOUR-EMAIL@example.com]
+
+## Consent
+
+By using QuizzyLive, you consent to this Privacy Policy and agree to its terms.
+
+---
+
+**QuizzyLive** - Create and play interactive quizzes in real-time
